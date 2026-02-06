@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Notas</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Lista de Notas</h1>
+        
+        <p class="instruccion">
+            Agrega notas a tu lista. Se guardan automáticamente.
+        </p>
+        
+        <div class="alerta" id="alerta">
+            Campo vacío
+        </div>
+        
+        <div class="entrada">
+            <input type="text" id="inputNota" placeholder="Escribe una nota">
+            <button id="btnAgregar">Agregar</button>
+        </div>
+        
+        <ul id="listaNotas"></ul>
+        
+        <div class="contador">
+            Notas: <span id="contador">0</span>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
